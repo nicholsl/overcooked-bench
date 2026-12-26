@@ -1,0 +1,38 @@
+{
+  "sweep_name": "sushi_1_2_2step_chunk_test",
+  "output_dir": "runs/sweeps",
+  "bridge_url": "http://127.0.0.1:17420",
+  "kitchens": ["s_sushi_1_2"],
+  "comm_modes": ["unrestricted"],
+  "repetitions": 1,
+  "tick_duration_ms": 250,
+  "steps_per_call": 2,
+  "stagger_agents": true,
+  "max_ticks": 100,
+  "max_budget_per_episode_usd": 1.6,
+  "total_sweep_budget_usd": 1.6,
+  "save_frames": true,
+  "export_videos": true,
+  "agents": [
+    {
+      "agent_id": "astra_6_3",
+      "player_index": 0,
+      "chef_color": "blue",
+      "provider": "openrouter",
+      "model": "openai/gpt-6.3-astra",
+      "max_output_tokens": 1000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    },
+    {
+      "agent_id": "opus_5_5",
+      "player_index": 1,
+      "chef_color": "red",
+      "provider": "openrouter",
+      "model": "anthropic/claude-opus-5.5",
+      "max_output_tokens": 1000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    }
+  ]
+}

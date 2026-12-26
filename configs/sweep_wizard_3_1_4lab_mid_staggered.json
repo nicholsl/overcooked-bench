@@ -1,0 +1,58 @@
+{
+  "sweep_name": "wizard_3_1_4lab_mid_staggered",
+  "output_dir": "runs/sweeps",
+  "bridge_url": "http://127.0.0.1:17420",
+  "kitchens": ["s_wizard_3_1"],
+  "comm_modes": ["unrestricted"],
+  "repetitions": 1,
+  "tick_duration_ms": 250,
+  "steps_per_call": 2,
+  "stagger_agents": true,
+  "max_ticks": 760,
+  "max_budget_per_episode_usd": 4.5,
+  "total_sweep_budget_usd": 4.5,
+  "save_frames": true,
+  "export_videos": true,
+  "agents": [
+    {
+      "agent_id": "blue_sol",
+      "player_index": 0,
+      "chef_color": "blue",
+      "provider": "openrouter",
+      "model": "openai/gpt-6.2-sol",
+      "max_output_tokens": 1000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    },
+    {
+      "agent_id": "red_sonnet",
+      "player_index": 1,
+      "chef_color": "red",
+      "provider": "openrouter",
+      "model": "anthropic/claude-sonnet-5.5",
+      "max_output_tokens": 1000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    },
+    {
+      "agent_id": "green_hydrogen",
+      "player_index": 2,
+      "chef_color": "green",
+      "provider": "openrouter",
+      "model": "google/gemini-4-hydrogen",
+      "max_output_tokens": 1000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    },
+    {
+      "agent_id": "yellow_grok",
+      "player_index": 3,
+      "chef_color": "yellow",
+      "provider": "openrouter",
+      "model": "x-ai/grok-4.7",
+      "max_output_tokens": 1000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    }
+  ]
+}

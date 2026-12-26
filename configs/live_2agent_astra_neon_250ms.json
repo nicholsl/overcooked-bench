@@ -1,0 +1,38 @@
+{
+  "experiment_name": "live_2agent_astra_neon_250ms_chat",
+  "max_ticks": 100,
+  "max_budget_usd": 2.5,
+  "save_frames": true,
+  "output_dir": "runs",
+  "env": {
+    "backend": "bepinex",
+    "kitchen_id": "live_current",
+    "tick_duration_ms": 250,
+    "level_duration_sec": 180.0,
+    "bridge_url": "http://127.0.0.1:17420"
+  },
+  "communication": {
+    "mode": "unrestricted",
+    "history_ticks_visible": 16
+  },
+  "agents": [
+    {
+      "agent_id": "astra_6_3",
+      "player_index": 0,
+      "chef_color": "blue",
+      "provider": "openrouter",
+      "model": "openai/gpt-6.3-astra",
+      "max_output_tokens": 1000,
+      "memory_turns": 8
+    },
+    {
+      "agent_id": "neon_4",
+      "player_index": 1,
+      "chef_color": "red",
+      "provider": "openrouter",
+      "model": "google/gemini-4-neon",
+      "max_output_tokens": 1000,
+      "memory_turns": 8
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+# Spins up 6 isolated headless Overcooked! 2 workers on 127.0.0.1:17421..17426
+# Usage:
+#   OVERCOOKED2_LINUX_DIR=/opt/overcooked2 docker compose -f deploy/docker-compose.fleet.yml up -d --build
+
+x-oc2-worker: &oc2-worker
+  build:
+    context: .
+    dockerfile: Dockerfile
+  restart: unless-stopped
+  shm_size: "1gb"
+  environment:
+    - OVERCOOKED_BRIDGE_HOST=+
+    - OVERCOOKED_BRIDGE_PORT=17420
+  volumes:
+    - "${OVERCOOKED2_LINUX_DIR:-/opt/overcooked2}:/game-ro:ro"
+
+services:
+  worker-1:
+    <<: *oc2-worker
+    container_name: oc2-worker-1
+    ports:
+      - "127.0.0.1:17421:17420"
+
+  worker-2:
+    <<: *oc2-worker
+    container_name: oc2-worker-2
+    ports:
+      - "127.0.0.1:17422:17420"
+
+  worker-3:
+    <<: *oc2-worker
+    container_name: oc2-worker-3
+    ports:
+      - "127.0.0.1:17423:17420"
+
+  worker-4:
+    <<: *oc2-worker
+    container_name: oc2-worker-4
+    ports:
+      - "127.0.0.1:17424:17420"
+
+  worker-5:
+    <<: *oc2-worker
+    container_name: oc2-worker-5
+    ports:
+      - "127.0.0.1:17425:17420"
+
+  worker-6:
+    <<: *oc2-worker
+    container_name: oc2-worker-6
+    ports:
+      - "127.0.0.1:17426:17420"

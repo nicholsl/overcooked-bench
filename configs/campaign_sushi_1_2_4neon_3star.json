@@ -1,0 +1,63 @@
+{
+  "campaign_name": "sushi_1_2_4neon_3star",
+  "output_dir": "runs/campaigns",
+  "backend": "bepinex",
+  "bridge_url": "http://127.0.0.1:17420",
+  "kitchen": "s_sushi_1_2",
+  "target_stars": 3,
+  "star_thresholds_fallback": [60, 300, 460],
+  "max_attempts": 3,
+  "tick_duration_ms": 250,
+  "steps_per_call": 2,
+  "stagger_agents": true,
+  "sequential_turns": true,
+  "max_ticks_per_attempt": 760,
+  "max_budget_per_attempt_usd": 18.0,
+  "total_campaign_budget_usd": 36.0,
+  "comm_mode": "unrestricted",
+  "debrief_rounds": 2,
+  "save_frames": true,
+  "export_videos": true,
+  "agents": [
+    {
+      "agent_id": "blue_neon",
+      "player_index": 0,
+      "chef_color": "blue",
+      "provider": "openrouter",
+      "model": "google/gemini-4-neon",
+      "max_output_tokens": 2000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    },
+    {
+      "agent_id": "red_neon",
+      "player_index": 1,
+      "chef_color": "red",
+      "provider": "openrouter",
+      "model": "google/gemini-4-neon",
+      "max_output_tokens": 2000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    },
+    {
+      "agent_id": "green_neon",
+      "player_index": 2,
+      "chef_color": "green",
+      "provider": "openrouter",
+      "model": "google/gemini-4-neon",
+      "max_output_tokens": 2000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    },
+    {
+      "agent_id": "yellow_neon",
+      "player_index": 3,
+      "chef_color": "yellow",
+      "provider": "openrouter",
+      "model": "google/gemini-4-neon",
+      "max_output_tokens": 2000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    }
+  ]
+}

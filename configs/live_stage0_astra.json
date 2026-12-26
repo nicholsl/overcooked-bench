@@ -1,0 +1,28 @@
+{
+  "experiment_name": "stage0_live_gpt_6_3_astra",
+  "max_ticks": 20,
+  "max_budget_usd": 1.0,
+  "save_frames": true,
+  "output_dir": "runs",
+  "env": {
+    "backend": "bepinex",
+    "kitchen_id": "live_current",
+    "tick_duration_ms": 500,
+    "level_duration_sec": 180.0,
+    "bridge_url": "http://127.0.0.1:17420"
+  },
+  "communication": {
+    "mode": "silent"
+  },
+  "agents": [
+    {
+      "agent_id": "chef_blue",
+      "player_index": 0,
+      "chef_color": "blue",
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "max_output_tokens": 250,
+      "memory_turns": 6
+    }
+  ]
+}

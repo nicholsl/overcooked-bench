@@ -1,0 +1,38 @@
+{
+  "sweep_name": "sushi_1_3_chat_vs_silent",
+  "output_dir": "runs/sweeps",
+  "bridge_url": "http://127.0.0.1:17420",
+  "kitchens": ["s_sushi_1_3"],
+  "comm_modes": ["unrestricted", "silent"],
+  "repetitions": 1,
+  "tick_duration_ms": 250,
+  "steps_per_call": 2,
+  "stagger_agents": true,
+  "max_ticks": 100,
+  "max_budget_per_episode_usd": 2.5,
+  "total_sweep_budget_usd": 5.0,
+  "save_frames": true,
+  "export_videos": true,
+  "agents": [
+    {
+      "agent_id": "astra_6_3",
+      "player_index": 0,
+      "chef_color": "blue",
+      "provider": "openrouter",
+      "model": "openai/gpt-6.3-astra",
+      "max_output_tokens": 1200,
+      "memory_turns": 8,
+      "reasoning_effort": "low"
+    },
+    {
+      "agent_id": "neon_4",
+      "player_index": 1,
+      "chef_color": "red",
+      "provider": "openrouter",
+      "model": "google/gemini-4-neon",
+      "max_output_tokens": 1200,
+      "memory_turns": 8,
+      "reasoning_effort": "low"
+    }
+  ]
+}

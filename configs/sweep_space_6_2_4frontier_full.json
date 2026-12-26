@@ -1,0 +1,58 @@
+{
+  "sweep_name": "space_6_2_4frontier_full",
+  "output_dir": "runs/sweeps",
+  "bridge_url": "http://127.0.0.1:17420",
+  "kitchens": ["s_space_6_2"],
+  "comm_modes": ["unrestricted"],
+  "repetitions": 1,
+  "tick_duration_ms": 250,
+  "steps_per_call": 2,
+  "stagger_agents": true,
+  "max_ticks": 900,
+  "max_budget_per_episode_usd": 18.0,
+  "total_sweep_budget_usd": 18.0,
+  "save_frames": true,
+  "export_videos": true,
+  "agents": [
+    {
+      "agent_id": "blue_astra",
+      "player_index": 0,
+      "chef_color": "blue",
+      "provider": "openrouter",
+      "model": "openai/gpt-6.3-astra",
+      "max_output_tokens": 1000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    },
+    {
+      "agent_id": "red_opus",
+      "player_index": 1,
+      "chef_color": "red",
+      "provider": "openrouter",
+      "model": "anthropic/claude-opus-5.5",
+      "max_output_tokens": 1000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    },
+    {
+      "agent_id": "green_argon",
+      "player_index": 2,
+      "chef_color": "green",
+      "provider": "openrouter",
+      "model": "google/gemini-4-argon",
+      "max_output_tokens": 1000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    },
+    {
+      "agent_id": "yellow_grok",
+      "player_index": 3,
+      "chef_color": "yellow",
+      "provider": "openrouter",
+      "model": "x-ai/grok-4.7",
+      "max_output_tokens": 1000,
+      "memory_turns": 8,
+      "reasoning_effort": "minimal"
+    }
+  ]
+}

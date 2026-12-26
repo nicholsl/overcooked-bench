@@ -1,0 +1,26 @@
+{
+  "experiment_name": "stage0_single_agent_competence",
+  "max_ticks": 60,
+  "max_budget_usd": 2.0,
+  "save_frames": true,
+  "output_dir": "runs",
+  "env": {
+    "backend": "mock",
+    "kitchen_id": "kitchen_1_onion_soup",
+    "tick_duration_ms": 500,
+    "level_duration_sec": 180.0,
+    "bridge_url": "http://127.0.0.1:17420"
+  },
+  "communication": {
+    "mode": "silent"
+  },
+  "agents": [
+    {
+      "agent_id": "chef_blue",
+      "player_index": 0,
+      "chef_color": "blue",
+      "provider": "scripted",
+      "model": "scripted-v1"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+runs/
+vendor/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+bepinex_plugin/bin/
+bepinex_plugin/obj/
+*.dll

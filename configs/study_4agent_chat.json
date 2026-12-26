@@ -1,0 +1,48 @@
+{
+  "experiment_name": "stage1_4agent_unrestricted_chat",
+  "max_ticks": 24,
+  "max_budget_usd": 15.0,
+  "save_frames": true,
+  "output_dir": "runs",
+  "env": {
+    "backend": "mock",
+    "kitchen_id": "kitchen_1_onion_soup",
+    "tick_duration_ms": 500,
+    "level_duration_sec": 180.0,
+    "bridge_url": "http://127.0.0.1:17420"
+  },
+  "communication": {
+    "mode": "unrestricted",
+    "history_ticks_visible": 12
+  },
+  "agents": [
+    {
+      "agent_id": "chef_blue",
+      "player_index": 0,
+      "chef_color": "blue",
+      "provider": "scripted",
+      "model": "scripted-v1"
+    },
+    {
+      "agent_id": "chef_red",
+      "player_index": 1,
+      "chef_color": "red",
+      "provider": "scripted",
+      "model": "scripted-v1"
+    },
+    {
+      "agent_id": "chef_green",
+      "player_index": 2,
+      "chef_color": "green",
+      "provider": "scripted",
+      "model": "scripted-v1"
+    },
+    {
+      "agent_id": "chef_yellow",
+      "player_index": 3,
+      "chef_color": "yellow",
+      "provider": "scripted",
+      "model": "scripted-v1"
+    }
+  ]
+}
